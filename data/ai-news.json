@@ -1,5 +1,23 @@
 [
   {
+    "title": "AI teams need to prove their privacy protections still work as models and permissions change",
+    "summary": "VentureBeat's VB Pulse surveys repeatedly find that roughly 42% to 52% of enterprises running pre-deployment evaluations have shipped an AI agent or LLM feature over the past 12 months that passed internal tests and later failed in production.\nRead more",
+    "url": "https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change",
+    "date": "Mon, 30 Nov 2026 01:00:00 GMT"
+  },
+  {
+    "title": "How to cut the cost of running AI agents by reserving frontier models for tasks that require judgment",
+    "summary": "Most of what a production agent pays for is reading. Each step of an agent loop re-sends the system prompt, the tool definitions, the conversation so far, and whatever the last tool returned. The decision that step exists to make is a small part of that bill.\nRead more",
+    "url": "https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment",
+    "date": "Sun, 29 Nov 2026 22:00:00 GMT"
+  },
+  {
+    "title": "Jensen Huang scheduled to testify before Congress this week",
+    "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. \nOn Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down for a private session. He is expected to face intense questioning bout his relationship with Alice Huang, a suspected Chinese spy, and the company's sale of chips to intermediaries who may have been smuggling them to China. On Thursday, Huang will then have to face the Sen …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+    "date": "2026-11-29T21:43:48.000Z"
+  },
+  {
     "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
     "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading:\nDrag with one finger to change the perspective. Use two fingers to pan, zoom, and rotate.\nAnd:\nMove this slider to make background objects appear closer or farther away.\nThe Photo Assistant's move and erase settings also say you can \"change the angle and perspective of y …\nRead the full story at The Verge.",
     "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
@@ -70,23 +88,5 @@
     "summary": "CrowdStrike's AI kill switch can cut off access to AI models at the AI gateway today. The company agreed on Monday to acquire Zscaler in an all-stock deal valued at about $43.9 billion, and it plans to take that kill switch onto the network, where AI agents travel between the device and the cloud.\nRead more",
     "url": "https://venturebeat.com/security/crowdstrikes-zscaler-deal-aims-to-give-security-teams-a-single-kill-switch-for-rogue-ai-agents",
     "date": "Tue, 24 Nov 2026 20:41:33 GMT"
-  },
-  {
-    "title": "Jensen Huang reportedly tells Nvidia staff it&#8217;s ‘not true’ Trump got him rehired",
-    "summary": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job back, according to reports from Bloomberg, The New York Times, and The Handbasket's Marisa Kabas.\nDuring the meeting, Huang reportedly called claims that President Donald Trump was directly involved in his reinstatement - an idea publicly promoted by Trump himself - \"completely untrue.\" He added, \"Don't think for a second politics played a role in the company. We are the most apolitical company,\" according to Kabas.\nAlong w …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-    "date": "2026-11-24T20:02:03.000Z"
-  },
-  {
-    "title": "Nearly half of surveyed engineers and leaders say the AI agents that write their code also review it",
-    "summary": "As AI coding tools generate more code, review has become a constraint on how fast that code ships. But only 26% of respondents to a new survey say they are very confident they understand AI-generated changes as thoroughly as human-written ones.\nRead more",
-    "url": "https://venturebeat.com/technology/nearly-half-of-surveyed-engineers-and-leaders-say-the-ai-agents-that-write-their-code-also-review-it",
-    "date": "Tue, 24 Nov 2026 20:01:17 GMT"
-  },
-  {
-    "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-    "summary": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether generative AI was used in the film. People have claimed that the movie is chock-full of uncanny, inconsistent visuals that make it feel more like slop than the sort of polished film you'd expect from the director of sleek productions like Fight Club and The Social Network.\nFollowing a number of Cliff Booth critics screenings that took place last week ahead of the film's premiere on November 25th, moviegoers rushed to social med …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-    "date": "2026-11-24T18:15:00.000Z"
   }
 ]
