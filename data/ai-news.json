@@ -1,6 +1,60 @@
 [
   {
-    "title": "AI teams need to prove their privacy protections still work as models and permissions change",
+    "title": "AI agents make the strongest case yet for hybrid cloud",
+    "summary": "The next phase of agentic AI will require more deliberate decisions about what to automate, which models to use and where those models should run. My discussion with Carsten Thoma, president and executive chairman of Celonis, brought those decisions together around a practical question: Does the organization, from business process owners to IT leaders, understand how a process actually works well enough to give an agent responsibility for it?\nRead more",
+    "url": "https://venturebeat.com/infrastructure/ai-agents-make-the-strongest-case-yet-for-hybrid-cloud",
+    "date": "Tue, 01 Dec 2026 00:44:26 GMT"
+  },
+  {
+    "title": "Anthropic says its AI hasn’t broken current encryption standards",
+    "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including how to disclose a high-profile \"break\" in today's encryption methods. The only other information was a placeholder link to a statement that hadn't yet been published (and has since appeared on the website).\nDespite how little information it delivered, the post's initial impact was explos …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+    "date": "2026-11-30T23:06:28.000Z"
+  },
+  {
+    "title": "The College Board says SAT test taker data was breached with help from AI",
+    "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to create accounts and apply for financial aid.\n\"We have no evidence of improper access to our repository of test scores and content,\" the College Board says, adding that the attacker may have submitted password reset requests \"in some cases.\"\nThe College Board tells NPR that the incident \"has the markings of being facil …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+    "date": "2026-11-30T20:32:52.000Z"
+  },
+  {
+    "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+    "summary": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images\t\n\nApple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair staffing policies to prevent employees from jumping ship.\nIn July Apple alleged that former engineers who joined OpenAI stole Apple's trade secrets to advance plans for OpenAI's first AI hardware device. The two companies have traded blows over the accusations ever  …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+    "date": "2026-11-30T19:14:07.000Z"
+  },
+  {
+    "title": "Anthropic CEO says next major AI model will be delayed for 6 weeks to improve safety: what does it mean for customers?",
+    "summary": "Anthropic is giving its safety teams at least six more weeks before it starts training its next frontier AI model. The company had planned to begin pretraining in November but pushed the work to January 2027 at the earliest, CEO Dario Amodei said Monday. Anthropic wants more time to secure the model’s weights and improve how reliably the system behaves as intended. If that work falls short, Amodei said the company will extend the delay.\nRead more",
+    "url": "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers",
+    "date": "Mon, 30 Nov 2026 19:13:34 GMT"
+  },
+  {
+    "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+    "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\"\nThrough these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that include the Associated Press, the BBC, the Australian Broadcasting Corporation, The Atlantic, CNN, Condé Nast, The Globe and Mail, the LA Times, The Washington Post, and the Telegraph. The partnerships also include local publications such as The Arizona Rep …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+    "date": "2026-11-30T15:15:41.000Z"
+  },
+  {
+    "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+    "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models.\nAmodei says the speed limit would help prevent something called recursive self-improvement, or when an AI model autonomously creates another generation of models \"all without any human intervention and understanding.\" Though Amodei says AI isn't capable of this yet, he proposes forcing AI companies to wait 60 to 90 days …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+    "date": "2026-11-30T15:10:04.000Z"
+  },
+  {
+    "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+    "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. \nNvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The compliance exec will report to both the CEO and the board of directors, while the other two report to the CEO, who still has questions to answer about everything that's happened so far with his own behavior and the distribution of Nvidia's AI hardware. In the press relea …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+    "date": "2026-11-30T15:03:11.000Z"
+  },
+  {
+    "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+    "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, in contrast to what Amazon describes as \"bolted-on experiences\" in legacy apps like Microsoft Word and PowerPoint.\nThe new tools are being added to AWS Quick, Amazon's AI-native workspace for businesses, and provide agent-first architecture, and live data connectivity that enables connected agent …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+    "date": "2026-11-30T13:14:30.000Z"
+  },
+  {
+    "title": "How to catch AI privacy violations in data pipelines and agent workflows before release",
     "summary": "VentureBeat's VB Pulse surveys repeatedly find that roughly 42% to 52% of enterprises running pre-deployment evaluations have shipped an AI agent or LLM feature over the past 12 months that passed internal tests and later failed in production.\nRead more",
     "url": "https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change",
     "date": "Mon, 30 Nov 2026 01:00:00 GMT"
@@ -34,59 +88,5 @@
     "summary": "Widgets, your way. | Photo: Allison Johnson / The Verge\t\n\nAside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus.\nWhat I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and select my stop will slow me down enough to miss a bus. I need glanceable information, and I hoped that Android's vibe-coded widget feature could help me out here. It hasn't, to my disappointment, but I still had a good time cooking up other widgets.\nGoogle announced the ability to create custom widgets using AI back at I/O in the spring. It's called Create My Widget, and it's pa …\nRead the full story at The Verge.",
     "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
     "date": "2026-11-27T14:00:00.000Z"
-  },
-  {
-    "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-    "summary": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - more than 2.1 million of them registered to minors - with no safeguards for the people whose conversations are being sold.\"\nIn October, Character.AI filed for bankruptcy following years of scandals and legal challenges, including from Disney. Disney ended up buying some of the company's assets and hiring its CEO, K …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-    "date": "2026-11-26T09:54:40.000Z"
-  },
-  {
-    "title": "MCP servers can now deliver AI agent skills, changing what companies approve when they connect one",
-    "summary": "Anthropic is adding support for Skills over MCP in Claude and Claude Code in public beta, two years after introducing the Model Context Protocol (MCP).\nRead more",
-    "url": "https://venturebeat.com/technology/mcp-servers-can-now-deliver-ai-agent-skills-changing-what-companies-approve-when-they-connect-one",
-    "date": "Wed, 25 Nov 2026 23:04:19 GMT"
-  },
-  {
-    "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-    "summary": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come to market.\nFirst spotted by Patentlyze, the patent - which was filed last May and published last week - describes how My Channel would use a person's demographic data and viewing history to create its own prompts that would then be fed into an LLM to help generate AI videos tailored to that …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-    "date": "2026-11-25T21:51:26.000Z"
-  },
-  {
-    "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-    "summary": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several others also pursuing the idea of putting AI data centers in space, including Google and Blue Origin, this is the first approval the agency has granted for a full \"constellation\" of AI satellites.\nThe FCC's approval requires SpaceX to deploy at least one satellite by 2033, and meet the 1 million satellite milestone by 2040. The FCC also deferred SpaceX's request to dispose of satellites located above 600km in space \"graveyard\" orbits, rather than  …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-    "date": "2026-11-25T17:44:51.000Z"
-  },
-  {
-    "title": "Nothing offers a full look at its AI earbuds and charging case",
-    "summary": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcribe, and summarize your conversations.\nLike the Ear 3, the Ear Note's microphone-equipped case comes with a \"Talk\" button that you can use to record your own voice. There's also a new \"Record\" button that can record and transcribe your conversations. In a post on X, Nothing CEO Carl Pei says the button will allow you to record calls through the earbuds, and meetings through the case as a \"first step toward a hardware context layer for AI.\"\n\nAs p …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-    "date": "2026-11-25T16:00:59.000Z"
-  },
-  {
-    "title": "  Can you give AI agents live data without rebuilding your data stack?",
-    "summary": "Presented by EnterpriseDB\nRead more",
-    "url": "https://venturebeat.com/data/can-you-give-ai-agents-live-data-without-rebuilding-your-data-stack",
-    "date": "Wed, 25 Nov 2026 15:00:00 GMT"
-  },
-  {
-    "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-    "summary": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of products the AI agent recommends and the potential impact on the ecommerce giant's advertising revenue.\nAs reported by Fortune, Amazon is concerned that it could lose advertising revenue by allowing Muse on its site, since it depends on actual humans seeing ads across its online marketplace. It's also reportedly worried about the quality of the product search results that Muse will present to users, as well as whether the AI age …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-    "date": "2026-11-25T14:12:33.000Z"
-  },
-  {
-    "title": "Has vibe coding made open source the new normal for synths?",
-    "summary": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for now, others have embraced the modding community. In the last several weeks, as it's become clear that no piece of music gear is safe from Claude and a subreddit full of curious tinkerers, companies have begun making more and more of their devices open source.\nThe biggest name to decide \"if you can't beat 'em, join 'em\" is inMusic, the parent company of Akai, Moog, Native Instruments, and more. \"We're going t …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
-    "date": "2026-11-25T13:00:00.000Z"
-  },
-  {
-    "title": "CrowdStrike’s Zscaler deal aims to give security teams a single kill switch for rogue AI agents",
-    "summary": "CrowdStrike's AI kill switch can cut off access to AI models at the AI gateway today. The company agreed on Monday to acquire Zscaler in an all-stock deal valued at about $43.9 billion, and it plans to take that kill switch onto the network, where AI agents travel between the device and the cloud.\nRead more",
-    "url": "https://venturebeat.com/security/crowdstrikes-zscaler-deal-aims-to-give-security-teams-a-single-kill-switch-for-rogue-ai-agents",
-    "date": "Tue, 24 Nov 2026 20:41:33 GMT"
   }
 ]
