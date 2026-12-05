@@ -1,5 +1,11 @@
 [
   {
+    "title": "After the NSA's encryption warning, a former Navy cryptologist recommends upgrading key exchange before digital signatures",
+    "summary": "The U.K.’s National Cyber Security Centre (NCSC) confirmed Thursday that a new cryptographic discovery affects algorithms now in use, The Record reported. One day earlier, the NSA advised national security system owners, operators and vendors to “immediately accelerate” their transition to post-quantum cryptography, which is designed to resist attacks from quantum computers. Neither agency has said which algorithms the discovery affects.\nRead more",
+    "url": "https://venturebeat.com/security/after-the-nsas-encryption-warning-a-former-navy-cryptologist-recommends-upgrading-key-exchange-before-digital-signatures",
+    "date": "Fri, 04 Dec 2026 21:13:57 GMT"
+  },
+  {
     "title": "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops",
     "summary": "Alibaba released Qwen4-35B-A3B on Hugging Face and ModelScope, introducing the first open-weight model in its fourth-generation family under the permissive Apache 2.0 license.\nRead more",
     "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
@@ -82,11 +88,5 @@
     "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is \"far along in the process of removing\" most unapproved chatbot toys that are targeted at children from its website.\nThe US PIRG Education Fund is a nonprofit consumer research organization that tested several AI-enabled toys last year that are designed to have conversations with children, with simila …\nRead the full story at The Verge.",
     "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
     "date": "2026-12-03T16:24:27.000Z"
-  },
-  {
-    "title": "NSA cites AI discoveries in encryption warning — and a cryptographer says the threat may not require quantum computers",
-    "summary": "The National Security Agency on Wednesday told owners, operators and vendors of national security systems to speed up their move to post-quantum cryptography immediately.\nRead more",
-    "url": "https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers",
-    "date": "Thu, 03 Dec 2026 00:25:23 GMT"
   }
 ]
