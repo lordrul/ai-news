@@ -1,5 +1,11 @@
 [
   {
+    "title": "One confidently wrong answer can drive employees away from AI. Here’s how a VC firm built its Claude integration around that risk",
+    "summary": "Fifty-seven percent of enterprises have watched an AI agent be confidently wrong, according to VentureBeat's own survey of 101 companies this year. I would guess the real number is higher, because the wrong answers that matter are the ones nobody reports. Someone asks, gets a confident answer, acts on it, finds out later, and quietly stops using the tool. No ticket, no post-mortem. The tool just goes quiet.\nRead more",
+    "url": "https://venturebeat.com/orchestration/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk",
+    "date": "Sat, 05 Dec 2026 19:50:18 GMT"
+  },
+  {
     "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
     "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards.\nTheir joint statement begins:\nIn recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknes …\n\nRead the full story at The Verge.",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
@@ -82,11 +88,5 @@
     "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves the spending. This past Black Friday and Cyber Monday period marked the first shopping Super Bowl to flex the power of these AI agents - instead, they seem to have barely made a ripple.\nThe New York Times reported that orders from agents using Link, a digital wallet developed by Stripe, spent j …\nRead the full story at The Verge.",
     "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
     "date": "2026-12-03T17:42:52.000Z"
-  },
-  {
-    "title": "The Great Cryptography Crisis of 2026: what’s happening and what should you do about it?",
-    "summary": "Over the past week, an extraordinary chain of events has rattled the very foundations of internet security. Viral social media rumors claimed artificial intelligence had cracked the encryption protecting online banking. U.S. national security agencies issued an urgent call to overhaul digital infrastructure after frontier AI labs privately disclosed new mathematical discoveries.\nRead more",
-    "url": "https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it",
-    "date": "Thu, 03 Dec 2026 17:05:19 GMT"
   }
 ]
