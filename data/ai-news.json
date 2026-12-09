@@ -1,5 +1,47 @@
 [
   {
+    "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+    "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. \nOn Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed in to add, \"And it won't even require a quantum computer it turns out…\", which some have read as an allusion to the recent announcement by OpenAI and Anthropic that they had found \"weaknesses\" in the cryptography underlying much of the internet.\n\n\nAnd it won't even require a quantum computer it t …\n\n\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+    "date": "2026-12-09T18:20:18.000Z"
+  },
+  {
+    "title": "The transition to post-quantum cryptography is urgent but confusing",
+    "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI findings that underscore \"weaknesses in some of the cryptography that protects the internet,\" we may need to revisit that assumption. Urgently.\nExperts tell The Verge there are still a lot of unanswered questions about the nature of the potential threat, and the speed with which we need to act to address it. The confusion and panic o …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+    "date": "2026-12-09T17:34:17.000Z"
+  },
+  {
+    "title": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
+    "summary": "The enterprise AI race has moved past debating which chatbot drafts the cleanest memo.\nRead more",
+    "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+    "date": "Wed, 09 Dec 2026 15:01:49 GMT"
+  },
+  {
+    "title": "The retrieval architecture that gets AI to production",
+    "summary": "Presented by Elastic\nRead more",
+    "url": "https://venturebeat.com/infrastructure/the-retrieval-architecture-that-gets-ai-to-production",
+    "date": "Wed, 09 Dec 2026 15:00:00 GMT"
+  },
+  {
+    "title": "Google is rolling out its Gemini AI agent for work",
+    "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use.\nThe Gemini agent runs in the cloud, meaning you can give it a task on one device and check on the results on another. Because it's connected to your Google Workspace, it can pull information from things like your email, documents, and calendar to get things done and help you stay organized. With Minis, you can create AI agents with dedicated functions a …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+    "date": "2026-12-09T14:30:00.000Z"
+  },
+  {
+    "title": "The SaaSpocalypse has winners: Snowflake, Databricks and CrowdStrike soar while buyers cut customer service and design software",
+    "summary": "AI is dividing the software industry. Many vendors that sell the data platforms AI agents run on, or the software that secures what those agents do, are pulling ahead, and many vendors that sell applications for people to work in, priced by the seat, are under pressure from customers and investors alike.\nRead more",
+    "url": "https://venturebeat.com/technology/the-saaspocalypse-has-winners-snowflake-databricks-and-crowdstrike-soar-while-buyers-cut-customer-service-and-design-software",
+    "date": "Wed, 09 Dec 2026 14:00:00 GMT"
+  },
+  {
+    "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+    "summary": "New York Governor Kathy Hochul. | AFP via Getty Images\t\n\nNew York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon.\nIn a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across 42 state agencies - including departments of state, health, labor, transportation, and financial services, alongside the state gaming commission and office of cannabis management -  targeting what it describes as outdated rules and burdensome fees.\nAmong the antiquated requirements slated for modern …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+    "date": "2026-12-09T12:00:00.000Z"
+  },
+  {
     "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
     "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.\nThe safeguards will prevent users from using Claude to research \"new ways to break widely used cryptography, such as attacks on today's standard algorithms, their post-quantum replacements, or the design of secure communication protocols,\" according to Anthropic. They apply across Claude Opus 5.5, Fable 5.2, and Mythos 5.2.\nCryptography involves using math  …\nRead the full story at The Verge.",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
@@ -46,47 +88,5 @@
     "summary": "Google worked with creators to create custom styles you can use with Gemini and Nano Banana 3.\t\n\nGoogle is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva.\nOne big change with Nano Banana 3 is that the new model lets you edit single objects, and you can change an object's color with a hex code or update text to be a specific font. You can make backgrounds transparent and make your images work for different aspect ratios. Google also says that Nano Banana 3 has improved multi-turn consistenc …\nRead the full story at The Verge.",
     "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
     "date": "2026-12-08T17:00:00.000Z"
-  },
-  {
-    "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-    "summary": "The Ear Note’s headphones and case are equally important. | Image: Nothing\t\n\nThe AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest idea about AI hardware, but so far it's about the only one that works.\nMost of these recorders are dedicated, credit card-shaped devices designed to either sit on the table in front of you or stick to the back of your phone (the better to hear your calls). Nothing's new product, called the Ear Note, is something much more elegant. It's a $199 pair of headphones …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-    "date": "2026-12-08T16:00:00.000Z"
-  },
-  {
-    "title": "AI safety scores offer little clue about whether models will follow company policy",
-    "summary": "Presented by Anaconda\nRead more",
-    "url": "https://venturebeat.com/security/ai-safety-scores-offer-little-clue-about-whether-models-will-follow-company-policy",
-    "date": "Tue, 08 Dec 2026 15:00:00 GMT"
-  },
-  {
-    "title": "The Verge’s 2026 in review",
-    "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM price hikes, or the Big Tech backlash from the blue wave, we’re here to help. Plus, if that all gets to be a little much, we’ll have roundups of the year’s best in games and movies. A little Grand Theft Auto love story makes everything go down more easily.\nAs we approach 2027, here’s a chance to think back on 2026 and remember the wild, sometimes terrifying, occasionally delightful, rarely boring year we all just lived through.\n\n\n\t\t\t\n2026 was the make-or-break year for foldable phones\nThe biggest game of the year is made up of the tiniest details\nLaptops in 2026 are all about the haves and the have-nots\nThe year the techlash came to city council\nThe Verge Best of 2026\nThe tech that defined 2026, according to Verge Staff",
-    "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-    "date": "2026-12-08T13:35:49.000Z"
-  },
-  {
-    "title": "New York Times sues SpaceX over Grok copyright infringement",
-    "summary": "Elon Musk in Washington, DC, on September 29, 2026. | Photo: AFP / Getty Images\t\n\nThe New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok.\nThe lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely paraphrase[s]\" Times content. It includes examples of Grok producing verbatim extracts from Times articles, which it says diverts web traffic from the Times and reduces demand for subscriptions.\nIf individuals can access its content without having to pay or visit the website directly, \"many will do so,\" the lawsuit claim …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-    "date": "2026-12-08T11:35:34.000Z"
-  },
-  {
-    "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-    "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents:\nMoving forward, we, the companies building agents and context systems, commit to expanding support for standards that enable interoperable context. Where standards already exist, we will adopt and extend them. Where they don't, we will develop them together as AI evolves.\nThe group argue …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-    "date": "2026-12-07T18:26:12.000Z"
-  },
-  {
-    "title": "Welcome to the age of AI paranoia",
-    "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't definitively there.\nLast week, DreamWorks dropped a new teaser for its upcoming Shrek 5 animated movie. The 10-second clip showed off updated designs for the film's cast of fantasy characters and gave fans a tiny taste of Mike Myers' and Eddie Murphy's performances. But the teaser also left some viewers with …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-    "date": "2026-12-07T12:30:00.000Z"
-  },
-  {
-    "title": "One confidently wrong answer can drive employees away from AI. Here’s how a VC firm built its Claude integration around that risk",
-    "summary": "Fifty-seven percent of enterprises have watched an AI agent be confidently wrong, according to VentureBeat's own survey of 101 companies this year. I would guess the real number is higher, because the wrong answers that matter are the ones nobody reports. Someone asks, gets a confident answer, acts on it, finds out later, and quietly stops using the tool. No ticket, no post-mortem. The tool just goes quiet.\nRead more",
-    "url": "https://venturebeat.com/orchestration/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk",
-    "date": "Sun, 06 Dec 2026 23:00:00 GMT"
   }
 ]
