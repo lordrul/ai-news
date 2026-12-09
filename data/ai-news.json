@@ -1,5 +1,47 @@
 [
   {
+    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.\nThe safeguards will prevent users from using Claude to research \"new ways to break widely used cryptography, such as attacks on today's standard algorithms, their post-quantum replacements, or the design of secure communication protocols,\" according to Anthropic. They apply across Claude Opus 5.5, Fable 5.2, and Mythos 5.2.\nCryptography involves using math  …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "date": "2026-12-08T21:31:00.000Z"
+  },
+  {
+    "title": "AI-assisted attacks breached 3 companies, likely through a flaw fixed weeks earlier. When can CISOs afford to delay a patch?",
+    "summary": "As Microsoft’s December Patch Tuesday updates land, Cobalt CISO Andrew Obadiaru is reassessing how long his team can afford to wait before deploying security patches in response to AI-assisted attacks. His team already automates patching wherever it is safe to do so.\nRead more",
+    "url": "https://venturebeat.com/security/ai-assisted-attacks-breached-3-companies-likely-through-a-flaw-fixed-weeks-earlier-when-can-cisos-afford-to-delay-a-patch",
+    "date": "Tue, 08 Dec 2026 21:13:31 GMT"
+  },
+  {
+    "title": "Google's Nano Banana 3 is here and now lets you spot-edit AI images, upscale to 8K, and export SVGs via API",
+    "summary": "Google’s AI division Google DeepMind today released Nano Banana 3, its most precise AI image generation and editing model to date, alongside a redesigned visual editing interface in the Gemini app.\nRead more",
+    "url": "https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api",
+    "date": "Tue, 08 Dec 2026 19:58:47 GMT"
+  },
+  {
+    "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+    "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, accused of funneling chips to China in violation of US export laws.\nFederal prosecutors allege Shuwei \"Sam\" Shao helped Megaspeed procure servers with Nvidia GPUs while coordinating their shipments to China. Megaspeed is the Singapore-based company at the center of Nvidia CEO Jensen Huang's re …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+    "date": "2026-12-08T19:40:46.000Z"
+  },
+  {
+    "title": "Meta launches updated small proprietary model Muse Ember 1.1, cutting per-task costs in half",
+    "summary": "Meta, the giant social networking parent company of Facebook, Instagram, and WhatsApp, among others, today released Muse Ember 1.1, its updated lightweight multimodal AI model — boasting improved coding, agentic, and document-reading scores while cutting estimated benchmark costs per task roughly in half.\nRead more",
+    "url": "https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half",
+    "date": "Tue, 08 Dec 2026 18:51:10 GMT"
+  },
+  {
+    "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+    "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts.\nSmith said that IT teams across universities, utilities, and every other sector are exhausted. Hacks once thought only possible by a nation-state are being carried out by savvy individuals, and the rate of cyberattacks has essentially doubled in the last half of the year. The encryption upon which all of our bank accounts and water supplies are protected is under threat …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "date": "2026-12-08T18:21:20.000Z"
+  },
+  {
+    "title": "Canva’s new AI agent can design across its entire platform",
+    "summary": "Cora can reference templates from across Canva to generate a design. | Image: Canva\t\n\nCanva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you adjust its output with a prompt or by taking it into Canva's editor yourself.\nCora is a replacement for Canva's AI assistant, which the company launched in April as part of its big AI 2.0 update. It paused the rollout of its update shortly afterward, citing concerns about cost and server load. Months after reworki …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+    "date": "2026-12-08T18:00:00.000Z"
+  },
+  {
     "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
     "summary": "Google worked with creators to create custom styles you can use with Gemini and Nano Banana 3.\t\n\nGoogle is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva.\nOne big change with Nano Banana 3 is that the new model lets you edit single objects, and you can change an object's color with a hex code or update text to be a specific font. You can make backgrounds transparent and make your images work for different aspect ratios. Google also says that Nano Banana 3 has improved multi-turn consistenc …\nRead the full story at The Verge.",
     "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
@@ -10,6 +52,12 @@
     "summary": "The Ear Note’s headphones and case are equally important. | Image: Nothing\t\n\nThe AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest idea about AI hardware, but so far it's about the only one that works.\nMost of these recorders are dedicated, credit card-shaped devices designed to either sit on the table in front of you or stick to the back of your phone (the better to hear your calls). Nothing's new product, called the Ear Note, is something much more elegant. It's a $199 pair of headphones …\nRead the full story at The Verge.",
     "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
     "date": "2026-12-08T16:00:00.000Z"
+  },
+  {
+    "title": "AI safety scores offer little clue about whether models will follow company policy",
+    "summary": "Presented by Anaconda\nRead more",
+    "url": "https://venturebeat.com/security/ai-safety-scores-offer-little-clue-about-whether-models-will-follow-company-policy",
+    "date": "Tue, 08 Dec 2026 15:00:00 GMT"
   },
   {
     "title": "The Verge’s 2026 in review",
@@ -40,53 +88,5 @@
     "summary": "Fifty-seven percent of enterprises have watched an AI agent be confidently wrong, according to VentureBeat's own survey of 101 companies this year. I would guess the real number is higher, because the wrong answers that matter are the ones nobody reports. Someone asks, gets a confident answer, acts on it, finds out later, and quietly stops using the tool. No ticket, no post-mortem. The tool just goes quiet.\nRead more",
     "url": "https://venturebeat.com/orchestration/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk",
     "date": "Sun, 06 Dec 2026 23:00:00 GMT"
-  },
-  {
-    "title": "Apple could build an App Store for AI agents",
-    "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling an app with its own AI agent that Siri could hook into.\nThis would let Apple update its model for the AI age without fully abandoning the App Store model that has been so successful for it. But Gurman suggests that might not be enough to help the company catch up, calling it a \"legacy approach to software.\"\n …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-    "date": "2026-12-06T19:11:59.000Z"
-  },
-  {
-    "title": "When AI agents rewrite their own workflows, a one-time safety review is no longer enough",
-    "summary": "For two years, recursive self-improvement (RSI) sat in a strange corner of the AI conversation — alignment researchers argued about it, product teams ignored it, investors filed it under AGI timelines. That gap, however, is closing faster than most people imagined.\nRead more",
-    "url": "https://venturebeat.com/orchestration/when-ai-agents-rewrite-their-own-workflows-a-one-time-safety-review-is-no-longer-enough",
-    "date": "Sun, 06 Dec 2026 17:00:00 GMT"
-  },
-  {
-    "title": "YouTube is demonetizing AI music",
-    "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, but now it will cover singing voices too. \nIn a blog post announcing the move, Universal Music Group's Chief Digital Officer Michael Nash, said that \"YouTube is taking a very meaningful step by excluding fully AI-generated tracks from subscription payouts. Its new tool w …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-    "date": "2026-12-06T16:21:15.000Z"
-  },
-  {
-    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-    "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard was arrested for assaulting a Hell Gate reporter covering protests outside the event.\nAccording to reports, most staff only found out who was renting the space as Palantir began loadout for its party, prompting the resignation of at least one employee. Artists began canceling appearances almost immediate …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-    "date": "2026-12-05T22:46:47.000Z"
-  },
-  {
-    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-    "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards.\nTheir joint statement begins:\nIn recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknes …\n\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-    "date": "2026-12-05T19:49:32.000Z"
-  },
-  {
-    "title": "After the NSA's encryption warning, a former Navy cryptologist recommends upgrading key exchange before digital signatures",
-    "summary": "The U.K.’s National Cyber Security Centre (NCSC) confirmed Thursday that a new cryptographic discovery affects algorithms now in use, The Record reported. One day earlier, the NSA advised national security system owners, operators and vendors to “immediately accelerate” their transition to post-quantum cryptography, which is designed to resist attacks from quantum computers. Neither agency has said which algorithms the discovery affects.\nRead more",
-    "url": "https://venturebeat.com/security/after-the-nsas-encryption-warning-a-former-navy-cryptologist-recommends-upgrading-key-exchange-before-digital-signatures",
-    "date": "Fri, 04 Dec 2026 21:13:57 GMT"
-  },
-  {
-    "title": "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops",
-    "summary": "Alibaba released Qwen4-35B-A3B on Hugging Face and ModelScope, introducing the first open-weight model in its fourth-generation family under the permissive Apache 2.0 license.\nRead more",
-    "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
-    "date": "Fri, 04 Dec 2026 19:44:49 GMT"
-  },
-  {
-    "title": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
-    "summary": "When enterprise engineering leaders evaluate coding models, they usually fixate on headline leaderboard scores. Yet in VentureBeat’s first internal software-engineering evaluation across nine leading AI models—including Amazon’s newly launched open-weights model, Amazon Ergo 1.0—the biggest surprises did not come from who finished first.\nRead more",
-    "url": "https://venturebeat.com/technology/we-tested-9-frontier-ai-models-on-real-world-debugging-gemini-4-neon-leads-amazon-ergo-undercuts-qwen-by-6-5x-and-every-model-missed-the-same-trap",
-    "date": "Fri, 04 Dec 2026 01:51:30 GMT"
   }
 ]
