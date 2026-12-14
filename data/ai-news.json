@@ -1,5 +1,17 @@
 [
   {
+    "title": "AI-generated pipelines can pass a demo and still put production data at risk",
+    "summary": "Earlier this year I set out to build LawOnSight, an AI product that helps people understand a legal problem in plain language and then find an attorney who actually handles that kind of case. Behind the chat interface sits a data platform: Attorney and firm records pulled from several public sources, practice-area data, a curated library of legal content the AI draws its answers from, and an API that ties it all together.\nRead more",
+    "url": "https://venturebeat.com/orchestration/ai-generated-pipelines-can-pass-a-demo-and-still-put-production-data-at-risk",
+    "date": "Sun, 13 Dec 2026 22:15:00 GMT"
+  },
+  {
+    "title": "In an experiment, experts sided with AI 86% of the time — even when its preferences were randomly assigned",
+    "summary": "Anthropic recently published a concerning study about the influence of AI agents on human decision-making. It was a relatively simple experiment: 50 human experts were asked to make a set of binary decisions. Of course, there was a hook: Each expert was advised by a conversational agent programmed to randomly lean towards one of the two options. Thus, the human experts should have agreed with the AI agents half the time.\nRead more",
+    "url": "https://venturebeat.com/technology/in-an-experiment-experts-sided-with-ai-86-of-the-time-even-when-its-preferences-were-randomly-assigned",
+    "date": "Sun, 13 Dec 2026 16:15:00 GMT"
+  },
+  {
     "title": "Researchers derailed AI cyberattacks with video games",
     "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack, could be made to forget its task completely.\nWhile some of the more advanced models seemed able to quickly …\nRead the full story at The Verge.",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
@@ -76,17 +88,5 @@
     "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. It edited the document today to remove a lot - but not all - of the worrying language.\nThe January 6th Terms of Service now clearly state that Chamberlain Group (CG) does not own your content, and that any AI training on your videos will be opt-in.\n\"As between you and CG, you retain all of your ownership rights in  …\nRead the full story at The Verge.",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
     "date": "2026-12-11T09:07:13.000Z"
-  },
-  {
-    "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-    "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac.\nAs part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later,\" Apple says. You can tap into an app to dive into a conversation, though the apps have to be on your phone for them to show up on the HomeView. Apple also added a dedicated home screen Siri icon as another way to jump into a …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-    "date": "2026-12-10T21:59:56.000Z"
-  },
-  {
-    "title": "AI needs an architecture that keeps its options open",
-    "summary": "Presented by Nutanix\nRead more",
-    "url": "https://venturebeat.com/infrastructure/ai-needs-an-architecture-that-keeps-its-options-open",
-    "date": "Thu, 10 Dec 2026 17:34:48 GMT"
   }
 ]
