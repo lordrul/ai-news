@@ -1,5 +1,53 @@
 [
   {
+    "title": "OpenAI thinks AI agents need to get simpler",
+    "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of core products and platforms, frames the next year as one of streamlining: making it as simple as possible for people to use agentic AI. It's a strategy that OpenAI and other labs hope will expand their customer bases in 2027, even as public concerns about AI loom.\nIn an interview with The Verge, Sottiaux says OpenAI  …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "date": "2026-12-16T16:33:19.000Z"
+  },
+  {
+    "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours",
+    "summary": "“I’m bulletproof, nothing to lose … I am Titanium.”\nRead more",
+    "url": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
+    "date": "Wed, 16 Dec 2026 16:00:00 GMT"
+  },
+  {
+    "title": "IT performance in 2027 will take more than faster ticket resolution to measure",
+    "summary": "Presented by JumpCloud\nRead more",
+    "url": "https://venturebeat.com/security/it-performance-in-2027-will-take-more-than-faster-ticket-resolution-to-measure",
+    "date": "Wed, 16 Dec 2026 16:00:00 GMT"
+  },
+  {
+    "title": "Photoshop and Lightroom will let you disable generative AI",
+    "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency around how the technology is used in their work.\nThe setting can be found as an \"Enable generative AI features\" toggle under the Generative AI menu in Settings, which is available now for the latest versions of Photoshop (desktop and web) and Lightroom (desktop, Classic and web).\nThis update  …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+    "date": "2026-12-16T15:45:27.000Z"
+  },
+  {
+    "title": "100% or it isn’t governance: Inside the first McKnight Agent Trust Index Benchmark",
+    "summary": "Presented by EnterpriseDB\nRead more",
+    "url": "https://venturebeat.com/security/100-or-it-isnt-governance-inside-the-first-mcknight-agent-trust-index-benchmark",
+    "date": "Wed, 16 Dec 2026 15:00:00 GMT"
+  },
+  {
+    "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+    "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies are racing to build tools they cannot reliably control and that regulation is moving too slowly to address the risks.\nThe attorneys general of New Mexico, Rhode Island, Kentucky, and New Hampshire filed the lawsuit in the US District Court for the District of Rhode Island on Wednesday, according to the Times. T …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "date": "2026-12-16T13:13:06.000Z"
+  },
+  {
+    "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+    "summary": "Skydive is a good listener.\t\n\nI'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner.\nSkydive is part of ChatGPT's desktop app, and it's available only for MacOS right now. You need a Pro account ($100 per month) or higher to access it, and need to let Skydive record your audio and screen content. It'll also need access your microphone. Not for the faint of heart, although OpenAI says it doesn't save images or video of what's on your screen. Once it's enabled, …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+    "date": "2026-12-16T13:00:00.000Z"
+  },
+  {
+    "title": "AI shopping is glitchy, messy, and maybe great for business",
+    "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as we understand it was typically done by a store clerk, who did the actual collecting of grocery items on behalf of the customer. It seems obvious now, but at the time it was revolutionary. As Lisa C. Tolbert writes in the book Beyond Piggly Wiggly: Inventing the American Self-Service Grocery Store, the change from  …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+    "date": "2026-12-16T12:00:00.000Z"
+  },
+  {
     "title": "A compromised software updater kept delivering malware after antivirus quarantined it. Microsoft suspects attackers used AI agents",
     "summary": "Attackers who breached the hosting service behind DEUTZ's engine-diagnostics updater used it to push a credential stealer to \"over a thousand devices across hundreds of enterprises,\" Microsoft wrote Dec. 14. DEUTZ is a German industrial engine manufacturer. Service technicians use its SerDia diagnostic software to commission, diagnose and maintain DEUTZ engines.\nRead more",
     "url": "https://venturebeat.com/security/a-compromised-software-updater-kept-delivering-malware-after-antivirus-quarantined-it-microsoft-suspects-attackers-used-ai-agents",
@@ -40,53 +88,5 @@
     "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems.\nThe organization evaluated 13 AI models as agents and 27 as monitors. It asked the agents to perform a main job and a side task that they were instructed to hide from the safety monitor. At the same time, METR only told the monitors about the main task and asked them to detect any unrelated activity.\nIn one test, METR gave an A …\nRead the full story at The Verge.",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
     "date": "2026-12-15T19:00:00.000Z"
-  },
-  {
-    "title": "Muse AI now has a Windows app",
-    "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. (That Mac launch arrived a little over a week after it released Muse itself.)\nThis new app is a full Windows app, not a progressive web app, and it supports both x64 and ARM64 machines, Windows Central reports. You can give the app permissions to use your PC, though they're optional.\nMuse is a hit for Meta, with the company saying in October that more …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-    "date": "2026-12-15T18:46:25.000Z"
-  },
-  {
-    "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-    "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing or regenerating the whole song.\nThe expanded editing options in Lyria 4 also include \"prompt-controlled\" stem editing, which Google says you can use to \"extract, swap, or re-orchestrate instruments around vocals or melodies, or create covers that preserve exact vocals while repla …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-    "date": "2026-12-15T18:12:17.000Z"
-  },
-  {
-    "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-    "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its other operating costs.\nIncreases in traffic from AI bots and scrapers are making the situation even worse:\n\"At the same time, costly bot and scraper traffic is straining our infrastructure. This has had a significant impact on the Foundation's budgeting - investment in the technology behind Wikipedia, including the staff needed …\n\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-    "date": "2026-12-15T16:46:04.000Z"
-  },
-  {
-    "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-    "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from or ask about.\nJoe, who led Windows Phone and Windows 10 user experience at Microsoft before retiring in 2023, and Alexander, a master's student at Stanford University, built the app in less than a year using Claude Code and OpenAI's Codex. Now it's launching to the public in beta. In an interview with The Verg …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-    "date": "2026-12-15T16:30:00.000Z"
-  },
-  {
-    "title": "Public’s new trading platform is built around AI",
-    "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools.\nIn an example shared by Public, traders could ask its AI assistant to \"create a live options heatmap for Tesla, flagging unusual volume and big jumps in open interest,\" and it will build a module that appears on a fully customizable trading dashboard.\nThe update comes as digital trading platforms make a push for AI trading tools, with Public giving traders the abil …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-    "date": "2026-12-15T16:03:16.000Z"
-  },
-  {
-    "title": "The workforce intelligence gap holding back your AI strategy",
-    "summary": "Presented by SAP\nRead more",
-    "url": "https://venturebeat.com/technology/the-workforce-intelligence-gap-holding-back-your-ai-strategy",
-    "date": "Tue, 15 Dec 2026 15:00:00 GMT"
-  },
-  {
-    "title": "In 2026, AI entertainment was still too sloppy for its own good",
-    "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how terrible generative \"art\" tends to be, there were a select few that demonstrated how the technology can be used to make things besides uninspired slop. While none of them are likely to make waves during this year's awards season, they each feel like a sign of how the entertainment industry is changing.\nFew  …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-    "date": "2026-12-15T12:00:00.000Z"
-  },
-  {
-    "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-    "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device or void its warranty.\n\"It has come to our attention that, on certain websites, social media platforms, online bulletin boards, and other internet sources, modified versions of the built-in software (firmware) of Fujifilm digital cameras, as well as tools designed to modify their specificat …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-    "date": "2026-12-15T11:30:59.000Z"
   }
 ]
