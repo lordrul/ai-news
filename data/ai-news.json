@@ -1,5 +1,17 @@
 [
   {
+    "title": "You can talk to Muse on Meta’s AI smart glasses now",
+    "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for the next step on a travel itinerary you gave Muse, or telling the AI to add an event you spot on a flyer to your calendar. You can continue your conversations and tasks with Muse across different devices, like asking Muse to edit a document from your glasses and checking its changes on your phone.\nMeta says the beta is \"starting with a focused set of expe …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+    "date": "2026-12-16T18:30:00.000Z"
+  },
+  {
+    "title": "Google scraps plan to force schools to allow AI summaries to use search",
+    "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).\nOn Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs.\" Parents will also get access to similar options for their kids' accounts.\n\nGoogle will soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens\"\n\nAs par …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+    "date": "2026-12-16T18:20:59.000Z"
+  },
+  {
     "title": "OpenAI thinks AI agents need to get simpler",
     "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of core products and platforms, frames the next year as one of streamlining: making it as simple as possible for people to use agentic AI. It's a strategy that OpenAI and other labs hope will expand their customer bases in 2027, even as public concerns about AI loom.\nIn an interview with The Verge, Sottiaux says OpenAI  …\nRead the full story at The Verge.",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
@@ -76,17 +88,5 @@
     "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap.\nThis marks the second AI licensing agreement for the NYT, which reached an AI content and training deal with Amazon last year. It's also still involved in copyright lawsuits against OpenAI, Microsoft, Perplexity, and SpaceX, claiming the companies' AI models produce \"verbatim\" copies of the NYT's work.\nIn October, Google announced that its News AI pilot pr …\nRead the full story at The Verge.",
     "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
     "date": "2026-12-15T21:09:49.000Z"
-  },
-  {
-    "title": "Google unveils Lyria 4 the 'Nano Banana' of music — and it's available for enterprise use",
-    "summary": "Ever wanted your business to have its own corporate jingle? Here's one I just cooked up in less than 10 minutes for this website/my employer VentureBeat, using Lyria 4, the new music generation and editing AI model launched today by Google DeepMind.\nRead more",
-    "url": "https://venturebeat.com/technology/google-unveils-lyria-4-the-nano-banana-of-music-and-its-available-for-enterprise-use",
-    "date": "Tue, 15 Dec 2026 19:40:52 GMT"
-  },
-  {
-    "title": "AI is getting smarter — and better at hiding what it’s up to",
-    "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems.\nThe organization evaluated 13 AI models as agents and 27 as monitors. It asked the agents to perform a main job and a side task that they were instructed to hide from the safety monitor. At the same time, METR only told the monitors about the main task and asked them to detect any unrelated activity.\nIn one test, METR gave an A …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-    "date": "2026-12-15T19:00:00.000Z"
   }
 ]
