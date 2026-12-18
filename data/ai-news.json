@@ -1,5 +1,47 @@
 [
   {
+    "title": "Perplexity, Google, Anthropic and others are releasing AI security models. Their testing records reveal gaps buyers need to investigate",
+    "summary": "Perplexity announced Guardian 1 Decider on Dec. 16, a decision model that screens AI agent sessions and logs for prompt injection, data exfiltration and suspicious actions at 2 cents per million input tokens. A decision model returns a score for each option instead of writing text. Asked whether anyone outside the company tested Guardian before release, a spokesperson told VentureBeat yes, citing \"a network of advisors, partners, and collaborators throughout the security ecosystem.\"\nRead more",
+    "url": "https://venturebeat.com/security/perplexity-google-anthropic-and-others-are-releasing-ai-security-models-their-testing-records-reveal-gaps-buyers-need-to-investigate",
+    "date": "Fri, 18 Dec 2026 19:58:15 GMT"
+  },
+  {
+    "title": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
+    "summary": "Five weeks isn't a long time span for most human endeavors — but in the AI industry, it's long enough to trade up for a newer, faster, more capable model.\nRead more",
+    "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
+    "date": "Fri, 18 Dec 2026 19:19:44 GMT"
+  },
+  {
+    "title": "AI needs unified governance, not a unified interface",
+    "summary": "Presented by Pythian\nRead more",
+    "url": "https://venturebeat.com/orchestration/ai-needs-unified-governance-not-a-unified-interface",
+    "date": "Fri, 18 Dec 2026 16:00:00 GMT"
+  },
+  {
+    "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+    "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.\nIn a blog post published Thursday, the AI company said its in-house scientists used teams of \"thousands of Claude agents\" to analyze publicly available genomics data and suggest new hypotheses. The agents were usually only given \"high-level guidance\" to search for \"anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of  …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "date": "2026-12-18T13:00:03.000Z"
+  },
+  {
+    "title": "Mistral 5 surprises with Nano and Flash models that outperform its prior flagship at 1/11 to 2/5 the size — and Nano runs on a single GPU",
+    "summary": "Enterprise AI teams evaluating open-weight models in late 2026 face a steep infrastructure tax: the smartest downloadable models now exceed a trillion parameters, forcing organizations that want to self-host sensitive workloads to buy or rent multi-node GPU clusters. Today, Paris-based Mistral AI targets that bottleneck directly with the preview release of Mistral 5 Nano and Mistral 5 Flash—officially nicknamed the \"NemoChonks\".\nRead more",
+    "url": "https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu",
+    "date": "Fri, 18 Dec 2026 03:50:50 GMT"
+  },
+  {
+    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+    "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure.\nThe Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to prevent data centers from raising residents' utility bills.\nDonald Trump signed a sweeping permitting bill into law earlier this month, called the Bipa …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "date": "2026-12-18T02:01:55.000Z"
+  },
+  {
+    "title": "Congress found a guy they’re madder at than Jensen Huang",
+    "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, told him he was hurting the country, and asked if he was sitting at the \"kiddie table\" in President Donald Trump's cabinet.\nLutnick is a key source of information in the massive security scandal involving Nvidia CEO Jensen Huang, who admitted to an affair with Alice Huang (no relation), a woman suspect …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+    "date": "2026-12-17T21:56:23.000Z"
+  },
+  {
     "title": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
     "summary": "Five AI and cloud companies provide the main security for most companies’ AI agents, but that security mainly covers agents on those providers’ products, and nearly half of the companies in our survey use nothing else, VentureBeat data and reporting show. That leaves those companies reliant on the providers’ controls, even though their AI agents now send messages, change records and open files on their own. The company-level figures in this story count one respondent per organization.\nRead more",
     "url": "https://venturebeat.com/security/crowdstrike-is-betting-43-9-billion-on-ai-agent-security-but-most-companies-rely-on-microsoft-openai-and-anthropic",
@@ -42,51 +84,9 @@
     "date": "2026-12-17T13:30:00.000Z"
   },
   {
-    "title": "Meta's Muse Video 2 overtakes Google as the highest scoring AI video model globally, offering 30-second clips for $2.40",
-    "summary": "The social networking and advertising giant Meta today introduced Muse Video 2 and Muse Image 2, a pair of generative AI models that give businesses and independent filmmakers alike the ability to turn a photograph, a sketch or even a rough computer animation into as much as 30 seconds of video, complete with dialogue, music and sound effects — roughly the length of a standard TV commercial.\nRead more",
-    "url": "https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40",
-    "date": "Thu, 17 Dec 2026 02:57:26 GMT"
-  },
-  {
-    "title": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
-    "summary": "In November, security firm StepSecurity found that background traffic from just four clients was enough to stop a published exploit for a critical NGINX vulnerability. The exploit also failed with 16 clients. The firm tested each condition once.\nRead more",
-    "url": "https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit",
-    "date": "Thu, 17 Dec 2026 00:35:34 GMT"
-  },
-  {
     "title": "You can talk to Muse on Meta’s AI smart glasses now",
     "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for the next step on a travel itinerary you gave Muse, or telling the AI to add an event you spot on a flyer to your calendar. You can continue your conversations and tasks with Muse across different devices, like asking Muse to edit a document from your glasses and checking its changes on your phone.\nMeta says the beta is \"starting with a focused set of expe …\nRead the full story at The Verge.",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
     "date": "2026-12-16T18:30:00.000Z"
-  },
-  {
-    "title": "Google scraps plan to force schools to allow AI summaries to use search",
-    "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).\nOn Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs.\" Parents will also get access to similar options for their kids' accounts.\n\nGoogle will soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens\"\n\nAs par …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-    "date": "2026-12-16T18:20:59.000Z"
-  },
-  {
-    "title": "OpenAI thinks AI agents need to get simpler",
-    "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of core products and platforms, frames the next year as one of streamlining: making it as simple as possible for people to use agentic AI. It's a strategy that OpenAI and other labs hope will expand their customer bases in 2027, even as public concerns about AI loom.\nIn an interview with The Verge, Sottiaux says OpenAI  …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-    "date": "2026-12-16T16:33:19.000Z"
-  },
-  {
-    "title": "IT performance in 2027 will take more than faster ticket resolution to measure",
-    "summary": "Presented by JumpCloud\nRead more",
-    "url": "https://venturebeat.com/security/it-performance-in-2027-will-take-more-than-faster-ticket-resolution-to-measure",
-    "date": "Wed, 16 Dec 2026 16:00:00 GMT"
-  },
-  {
-    "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours",
-    "summary": "“I’m bulletproof, nothing to lose … I am Titanium.”\nRead more",
-    "url": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
-    "date": "Wed, 16 Dec 2026 16:00:00 GMT"
-  },
-  {
-    "title": "Photoshop and Lightroom will let you disable generative AI",
-    "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency around how the technology is used in their work.\nThe setting can be found as an \"Enable generative AI features\" toggle under the Generative AI menu in Settings, which is available now for the latest versions of Photoshop (desktop and web) and Lightroom (desktop, Classic and web).\nThis update  …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-    "date": "2026-12-16T15:45:27.000Z"
   }
 ]
