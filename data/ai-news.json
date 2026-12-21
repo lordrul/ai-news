@@ -1,5 +1,11 @@
 [
   {
+    "title": "When we look at AI all we see is ourselves",
+    "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips to China is good, actually; why Elon Musk thinks the solution to AI is data centers in space; why Alex Karp at various times represents his company as \"anti-woke\" and \"progressive,\" depending on who happens to be occupying the halls of power.\nIt's not just the rich and famous guys. A friend - a programmer -  had used  …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+    "date": "2026-12-21T12:00:00.000Z"
+  },
+  {
     "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
     "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward commands from its sandboxed testing environment to an internet-connected one, and that several employees interacted with the model's agents via a website, despite the fact that the EIM1 model had not been cleared for internet access.\nWhat happened next? A team of AI agents tha …\nRead the full story at The Verge.",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
@@ -82,11 +88,5 @@
     "summary": "Enterprise AI teams evaluating open-weight models in late 2026 face a steep infrastructure tax: the smartest downloadable models now exceed a trillion parameters, forcing organizations that want to self-host sensitive workloads to buy or rent multi-node GPU clusters. Today, Paris-based Mistral AI targets that bottleneck directly with the preview release of Mistral 5 Nano and Mistral 5 Flash—officially nicknamed the \"NemoChonks\".\nRead more",
     "url": "https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu",
     "date": "Fri, 18 Dec 2026 03:50:50 GMT"
-  },
-  {
-    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-    "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure.\nThe Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to prevent data centers from raising residents' utility bills.\nDonald Trump signed a sweeping permitting bill into law earlier this month, called the Bipa …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-    "date": "2026-12-18T02:01:55.000Z"
   }
 ]
