@@ -1,5 +1,11 @@
 [
   {
+    "title": "Mathematicians challenge OpenAI to show its receipts",
+    "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest field-rattling announcement came via a bland website update Saturday evening). Yet both companies keep dropping \"results\" on mathematicians en masse without apparent care for how they land or what the results themselves even mean, leaving researchers struggling to figure everything out themselves.\nNow, exasperated mathemati …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "date": "2026-12-22T19:43:10.000Z"
+  },
+  {
     "title": "Google admits AI search is making ‘far fewer people’ visit websites",
     "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources cited by AI answer engines, and that most websites were never built to handle this scenario.\nHere's what it said:\nFor twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blu …\n\nRead the full story at The Verge.",
     "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
@@ -82,11 +88,5 @@
     "summary": "The first AI agent budget most companies approve is a guess. Not because finance is careless, but because the bill no longer depends on how many people use the software. It depends on how many things the agent does.\nRead more",
     "url": "https://venturebeat.com/orchestration/how-to-cut-ai-agent-costs-without-switching-models-or-renegotiating-contracts",
     "date": "Sun, 20 Dec 2026 23:45:00 GMT"
-  },
-  {
-    "title": "Meta’s Muse Glimmer 1.5 brings offline AI coding agents to a 32GB MacBook Pro and high-end Windows PCs",
-    "summary": "One of the more revealing details in Meta’s demonstration of its latest AI model is up in the menu bar of a MacBook Pro. The Wi-Fi is off.\nRead more",
-    "url": "https://venturebeat.com/technology/metas-muse-glimmer-1-5-brings-offline-ai-coding-agents-to-a-32gb-macbook-pro-and-high-end-windows-pcs",
-    "date": "Sun, 20 Dec 2026 22:06:47 GMT"
   }
 ]
