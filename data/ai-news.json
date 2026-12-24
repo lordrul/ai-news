@@ -1,5 +1,23 @@
 [
   {
+    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\"\nA variety of Meta employees are quoted across the filing, which was analyzed by Jason Kint. One acknowledged that \"we are disintermediating websites,\" while another flagged the risk that \"[w]e drive traffic away from publishers' links.\" One employee put it bluntly: \"Value to users is in opposition to value to publishers.\"\nEntrepreneur alleges that Meta …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "date": "2026-12-24T13:08:03.000Z"
+  },
+  {
+    "title": "The night sky is not your server farm",
+    "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution?\nWhy not just blast the data centers where no one is living? Put them in orbit. Problem solved.\nThat's what SpaceX plans to do, having recently received approval from the Federal Communications Commission to launch up to 1 million data center satellites into a sun-synchronous low Earth orbit as part of its Starmind program.\nThe FCC seems to have fully drunk the orbital data center Kool-Aid, promising that the plan will \"bring the human race closer to a Kardashev II civilizati …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+    "date": "2026-12-24T12:00:00.000Z"
+  },
+  {
+    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+    "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to the testing environment made by an employee.\n\"While the employee had legitimate access to the research environment,\" OpenAI said in an update to the initial alignment report, \"they deliberately modified the software used to run the experiment to remove security and safety monitor …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "date": "2026-12-24T10:50:37.000Z"
+  },
+  {
     "title": "Vercel's AI agent skill installer can pull malicious code while its directory shows three passing security audits",
     "summary": "An AI agent skill listed on Vercel's skills.sh still showed three passing security audits nearly five hours after a GitHub commit added malicious code.\nRead more",
     "url": "https://venturebeat.com/security/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added",
@@ -52,24 +70,6 @@
     "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California. Grammarly disabled Expert Review in March, following The Verge's reporting.\nSuperhuman CEO Shishir Mehrotra acknowledged the settlement in a statement to The Verge, saying: \n\"We've agree …\n\nRead the full story at The Verge.",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
     "date": "2026-12-22T22:54:35.000Z"
-  },
-  {
-    "title": "Mathematicians challenge OpenAI to show its receipts",
-    "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest field-rattling announcement came via a bland website update Saturday evening). Yet both companies keep dropping \"results\" on mathematicians en masse without apparent care for how they land or what the results themselves even mean, leaving researchers struggling to figure everything out themselves.\nNow, exasperated mathemati …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-    "date": "2026-12-22T19:43:10.000Z"
-  },
-  {
-    "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-    "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources cited by AI answer engines, and that most websites were never built to handle this scenario.\nHere's what it said:\nFor twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blu …\n\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-    "date": "2026-12-22T13:27:18.000Z"
-  },
-  {
-    "title": "Meta Muses can now talk to each other",
-    "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page when planning activities or day-to-day tasks.\nSome of the use case examples Meta provided for Muse Network include partners and parents coordinating school pickups and adjusting travel plans around flight schedules, or planning birthday parties and vacations between close friends that take all the participan …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-    "date": "2026-12-22T10:41:22.000Z"
   },
   {
     "title": "Reflection AI opens access to Beam 2.0 Base, allowing approved enterprises to build and own custom post-trained models",
