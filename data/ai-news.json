@@ -1,5 +1,23 @@
 [
   {
+    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "summary": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images\t\n\nAlexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans.\"\nThe quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public. Recently, Zuckerberg wrote about entrepreneurship, for example, saying in his manifesto that \"everyone will have powerful  …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "date": "2026-12-29T22:44:41.000Z"
+  },
+  {
+    "title": "78% of respondents with AI agents in production say at least one can take a sensitive action without human approval",
+    "summary": "Seventy-eight percent of respondents with AI agents in production say at least one can take a sensitive action, such as sending external messages or changing permissions, without human approval, VB Intelligence's November survey data and VentureBeat reporting show.\nRead more",
+    "url": "https://venturebeat.com/security/78-of-respondents-with-ai-agents-in-production-say-at-least-one-can-take-a-sensitive-action-without-human-approval",
+    "date": "Tue, 29 Dec 2026 22:31:43 GMT"
+  },
+  {
+    "title": "Oh My Pi maintainers missed their AI bot’s request to review a security fix. A researcher exploited the flaw 26 days later.",
+    "summary": "On Dec. 1, Oh My Pi's AI code review bot said a proposed fix for a flaw in its own code needed a maintainer's decision. The maintainers told VentureBeat they missed the request.\nRead more",
+    "url": "https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later",
+    "date": "Tue, 29 Dec 2026 21:03:13 GMT"
+  },
+  {
     "title": "PlayStation has been training AI on your personal data for months",
     "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it to use personal information to develop and train \"artificial intelligence and machine learning models,\" with the changes effective from September 29th, 2026.\nHere's the full notification that was emailed out to PlayStation users:\nWe want to let you know that we are updating our user Privacy Policy, e …\n\nRead the full story at The Verge.",
     "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
@@ -60,12 +78,6 @@
     "date": "2026-12-25T12:00:00.000Z"
   },
   {
-    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-    "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September.\nWhen the R1 was released in 2024 it underwhelmed - The Verge gave it 3/10 in our review, calling it \"underpowered and undercooked.\" OS3 is a fundamental rethink of how it should work, taking advantage of the fact that AI agents have now caught up to some of Rabbit's ambitions.\nWhile the R1 launched as a mostly standalone AI gadget, Rabbit fou …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-    "date": "2026-12-24T18:00:00.000Z"
-  },
-  {
     "title": "Vercel's AI agent skill installer can pull malicious code while its directory shows three passing security audits",
     "summary": "An AI agent skill listed on Vercel's skills.sh still showed three passing security audits nearly five hours after a GitHub commit added malicious code.\nRead more",
     "url": "https://venturebeat.com/security/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added",
@@ -76,17 +88,5 @@
     "summary": "Presented by Capgemini\nRead more",
     "url": "https://venturebeat.com/data/business-ready-data-is-the-missing-link-between-ai-investment-and-roi",
     "date": "Wed, 23 Dec 2026 11:26:53 GMT"
-  },
-  {
-    "title": "Reflection AI opens access to Beam 2.0 Base, allowing approved enterprises to build and own custom post-trained models",
-    "summary": "Reflection AI, the New York City-headquartered startup that's so-far made a name for itself training and releasing open source AI language models optimized for token efficiency (reduced verbosity, and therefore, reduced cost to complete tasks), today is back with a new release designed for enterprises and developers seeking to further customize their own models and own them outright.\nRead more",
-    "url": "https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models",
-    "date": "Mon, 21 Dec 2026 20:40:04 GMT"
-  },
-  {
-    "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
-    "summary": "Anthropic just launched updated versions of its flagship AI language model and mid-tier counterpart: Claude Opus 5.6 and Claude Sonnet 5.6.\nRead more",
-    "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
-    "date": "Mon, 21 Dec 2026 19:55:50 GMT"
   }
 ]
