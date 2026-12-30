@@ -1,5 +1,23 @@
 [
   {
+    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+    "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.\nThe industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvidia chips, and Nvidia props them up. Take CoreWeave, the poster child of the industry: Nvidia, an investor, was also CoreWeave's fourth-biggest customer at the time of its IPO, and even swooped in to rescue that IPO when it was in danger of failing. …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "date": "2026-12-30T13:00:00.000Z"
+  },
+  {
+    "title": "The year AI hacked it all",
+    "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them.\nStarting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week or even few days. Anthropic carefully rolled out a model that found vulnerabilities in \"every major operating system and web browser,\" only to see it fall into the hands of unauthorized users, then - a couple of months later - get briefly pulled offline due to national security concerns. Immediately after, …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+    "date": "2026-12-30T12:00:00.000Z"
+  },
+  {
+    "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+    "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027.\nIt's the second AI-powered Pixel 10 launch feature to be pulled, following the removal of Daily Hub in September last year, which recommended online content and compiled information around daily weather and your calendar events. While Google withdrew Daily Hub to \"enhance its performance,\" it makes no mention in its email as to why Cam …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "date": "2026-12-30T11:00:48.000Z"
+  },
+  {
     "title": "An attacker copied Gemini 4 code from a Google test environment. Here are 3 security checks for yours.",
     "summary": "Google said Tuesday that an attacker copied code from versions of two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The intrusion took place on Dec. 24 and 25 in a standalone cloud testing environment hosting Gemini models.\nRead more",
     "url": "https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours",
@@ -64,24 +82,6 @@
     "summary": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge\t\n\nI never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near when we don't have to engage with an email platform directly. It can't come soon enough.\nThis summer, I noticed the AI agents I was testing were flagging a couple of interesting emails. They were things that would have slipped through the cracks had the agents not brought them to my attention. \"Huh,\" I thought. \"That's nice.\" I'm not alone: Joanna Stern gave Chat …\nRead the full story at The Verge.",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
     "date": "2026-12-28T13:00:00.000Z"
-  },
-  {
-    "title": "The year AI broke our faith in the written world",
-    "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. At the center of it all is Pangram, an AI-detection startup founded in 2023, whose mission is to \"rebuild trust amid the increase in generative AI content.\"\nA noble mission indeed. But rather than rebuilding trust, Pangram is becoming an avatar for the fissures in the hopelessly fractured …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-    "date": "2026-12-28T12:30:00.000Z"
-  },
-  {
-    "title": "The AI race to where?",
-    "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough.\nWe hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development of a technology that even its own creators believe has a non-negligible chance of wiping out humanity. AI companies, investors, and politicians all need you to understand: This is urgent.\nBut a race to what, exactly? It's almost comical that a concept invoked to explain so much of what happens in AI is itself so po …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-    "date": "2026-12-28T12:00:00.000Z"
-  },
-  {
-    "title": "Jensen Huang and the dark side of the founder myth",
-    "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero's welcome among employees on his first day back. Then, days later, we all watched Huang dig a deeper hole for himself in his congressional testimony. At this point, I believe we are dealing with a man sunk so deep in delusion that he has fully detached from reality. Which is to say, we are dealing with a founder.\nNvidia, founded in 1993, actually …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-    "date": "2026-12-25T12:00:00.000Z"
   },
   {
     "title": "Vercel's AI agent skill installer can pull malicious code while its directory shows three passing security audits",
