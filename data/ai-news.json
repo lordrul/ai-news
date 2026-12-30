@@ -1,5 +1,11 @@
 [
   {
+    "title": "An attacker copied Gemini 4 code from a Google test environment. Here are 3 security checks for yours.",
+    "summary": "Google said Tuesday that an attacker copied code from versions of two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The intrusion took place on Dec. 24 and 25 in a standalone cloud testing environment hosting Gemini models.\nRead more",
+    "url": "https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours",
+    "date": "Tue, 29 Dec 2026 23:15:51 GMT"
+  },
+  {
     "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
     "summary": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images\t\n\nAlexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans.\"\nThe quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public. Recently, Zuckerberg wrote about entrepreneurship, for example, saying in his manifesto that \"everyone will have powerful  …\nRead the full story at The Verge.",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
@@ -82,11 +88,5 @@
     "summary": "An AI agent skill listed on Vercel's skills.sh still showed three passing security audits nearly five hours after a GitHub commit added malicious code.\nRead more",
     "url": "https://venturebeat.com/security/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added",
     "date": "Wed, 23 Dec 2026 17:13:29 GMT"
-  },
-  {
-    "title": "Business-ready data is the missing link between AI investment and ROI",
-    "summary": "Presented by Capgemini\nRead more",
-    "url": "https://venturebeat.com/data/business-ready-data-is-the-missing-link-between-ai-investment-and-roi",
-    "date": "Wed, 23 Dec 2026 11:26:53 GMT"
   }
 ]
