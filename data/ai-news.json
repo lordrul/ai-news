@@ -1,5 +1,11 @@
 [
   {
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. \nPlaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion dollars in total sales. It sells AI pins and credit-card-shaped recording devices, as well as a new set of AI recording earbuds, and says it has over 3 million users worldwide.\nOn December 15th, the company says it detected a \"cybersecurity incident …\nRead the full story at The Verge.",
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "date": "2027-01-01T21:08:31.000Z"
+  },
+  {
     "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
     "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it collects information about how users interact with a platform.\nThe admission comes just days after Anthropic removed a \"Umber Finch\" module from the Claude desktop app that gathered information about users' devices in the background. As reported by Axios, Anthropic recently removed a tool called \"Glistening …\nRead the full story at The Verge.",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
@@ -70,12 +76,6 @@
     "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it to use personal information to develop and train \"artificial intelligence and machine learning models,\" with the changes effective from September 29th, 2026.\nHere's the full notification that was emailed out to PlayStation users:\nWe want to let you know that we are updating our user Privacy Policy, e …\n\nRead the full story at The Verge.",
     "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
     "date": "2026-12-29T13:57:14.000Z"
-  },
-  {
-    "title": "Claude’s office suite is a logical step toward workplace slopification",
-    "summary": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge\t\n\nClaude's version of Google Docs makes perfect sense. \nIf you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the past week: Putting office tools right inside the chatbot charts a direct course to the inevitable slopification of the workplace.\nThe AI office looks innocent enough. On Claude's library tab, you'll find a familiar set of tools: docs, sheets, and slides included. But Microsoft Office (Claude's Version) is a little more malleable than the enter …\nRead the full story at The Verge.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-    "date": "2026-12-29T13:00:00.000Z"
   },
   {
     "title": "An attacker’s AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
